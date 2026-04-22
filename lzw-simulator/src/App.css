@@ -85,7 +85,8 @@ body {
 }
 
 .text-input {
-  width: 480px;
+  width: 100%;  
+  max-width: 100%;
   padding: 10px 12px;
   border-radius: 8px;
   border: 1px solid #4b5563;
@@ -94,6 +95,7 @@ body {
   font-family: monospace;
   font-size: 14px;
   outline: none;
+  box-sizing: border-box; 
 }
 
 .text-input:focus {
