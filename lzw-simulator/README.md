@@ -1,2 +1,1 @@
-##Live Link
-https://lzw-encoding-simulator.vercel.app/
+Live Link: https://lzw-encoding-simulator.vercel.app/
